@@ -94,20 +94,3 @@ Beyond writing code, I've worked as a **System Analyst**, **Team Leader**, and *
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pupuwn&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pupuwn&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=pupuwn&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
----
-
-<div align="center">
-  <sub>Thanks for stopping by ✨</sub>
-</div>
